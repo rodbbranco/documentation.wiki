@@ -35,3 +35,13 @@ This allows to start from an empty project, cleaning up the example that came by
 * Rerun `npx expo start` to start the development server again
 * Hit `r` on keyboard to reload the app.
 * Delete the `app-example` folder
+
+# Set up Routes
+In the `the app directory`, create a `(root)` folder, and a `(tabs)` folder inside `(root)`. This is for organizational purposes only,  they won't display in the URL. 
+
+<img width="152" alt="image" src="https://github.com/user-attachments/assets/b76beac7-9eb5-46de-be4a-d29dadfb4720" />
+
+Source: https://docs.expo.dev/router/layouts/#groups  
+
+Then, inside `(tabs)` we can create files to display screens that will include tabs. You can name these files whatever suits your app.
+For now I'll call mine `explore.tsx` and `profile.tsx`
