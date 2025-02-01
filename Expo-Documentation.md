@@ -102,6 +102,6 @@ Nativewind is a styling library. Source: https://www.nativewind.dev/
 
 Follow installation docs: https://www.nativewind.dev/getting-started/expo-router
 
-**If after following docs tailwindcss is not working, try the following:**
+**If after following the docs, tailwindcss is still not working, try the following:**
 * In `metro.config.js`, check if the path to `global.css` is correct
 * In `tailwind.config.js`, add `"./components/**/*.{js,jsx,ts,tsx}"` to the `content` array.
