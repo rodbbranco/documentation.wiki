@@ -120,3 +120,6 @@ For some reason, the `expo-splash-screen` plugin doesn't seem to work. Instead, 
       "backgroundColor": "yourAppBgColor"
     },
 ```
+
+# Sign-in Screen
+[Example](https://github.com/rodbbranco/documentation/blob/main/auth/sign-in-ui)
