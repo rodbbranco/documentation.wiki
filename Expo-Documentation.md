@@ -71,7 +71,7 @@ const Court = () => {
 export default Courts;
 ```
 
-In `index.tsx` we can do the following to check if the routes are working:
+In `index.tsx` we can do the following just to check if the routes are working:
 
 ```
 
