@@ -22,6 +22,16 @@ This is what the app will look like:
 
 ### 
 **Configuration files explained:**
-`tsconfig.json` this file contains the rules that Typescript will use to enforce type safety.
-`package.json` this file contains the project dependencies, scripts and metadata.
-`app.json` this file contains the configuration objects for the project. It's called the app config.
+* `tsconfig.json` contains the rules that Typescript will use to enforce type safety.
+* `package.json` contains the project dependencies, scripts and metadata.
+* `app.json` contains the configuration objects for the project. It's called the app config. These options change the project's behaviour while developing, building, submitting or updating the app.
+
+Note that in `app.json` React's `newArchEnable` is set to `true` by default. This new architecture is also known as a BRIDGELESS architecture. Before, we had to have a bridge to communicate between JavaScript and native mobile application code, which sometimes would lead to several communication issues. On the other hand, in the new architecture there is no bridge at all. React Native has introduced new methods to allow direct synchronous communication between JS and native code without the bridge.
+
+### Reset project template
+This allows to start from an empty project, cleaning up the example that came by default.
+
+* Run `npm run reset-project`
+* Rerun `npx expo start` to start the development server again
+* Hit `r` on keyboard to reload the app.
+* Delete the `app-example` folder
