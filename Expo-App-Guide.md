@@ -47,7 +47,7 @@ Then, inside `(tabs)` we can create files to display screens that will include t
 For now I'll call mine `explore.tsx` and `profile.tsx`
 
 In my case, I'm developing an app to showcase basketball courts locations, so I'll add a `courts` folder inside `(root)`.   
-Inside `properties` folder, create a new file `[id].tsx`:
+Inside `courts` folder, create a new file `[id].tsx`:
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/46cf836e-a24b-4363-a0e4-ff23cd5ef4f3" />
 
