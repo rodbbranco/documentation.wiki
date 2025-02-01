@@ -107,9 +107,9 @@ Follow installation docs: https://www.nativewind.dev/getting-started/expo-router
 * In `tailwind.config.js`, add `"./components/**/*.{js,jsx,ts,tsx}"` to the `content` array.
 
 # Splash Screen
-For some reason, the expo-splash-screen plugin doesn't seem to work. Instead, I'm using the `splash` property:
+For some reason, the `expo-splash-screen` plugin doesn't seem to work. Instead, I added the `splash` property and it works:
 
-´´´
+```
 "expo": {
     "name": "yourAppName",
     //(...)
