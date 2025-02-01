@@ -47,15 +47,18 @@ Then, inside `(tabs)` we can create files to display screens that will include t
 For now I'll call mine `explore.tsx` and `profile.tsx`
 
 In my case, I'm developing an app to showcase basketball courts locations, so I'll add a `courts` folder inside `(root)`.   
-Inside `properties` folder, create a new file `[id].tsx`,
+Inside `properties` folder, create a new file `[id].tsx`:
 
-We can extract the `id` and then declare it to see in which court we're on:
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/46cf836e-a24b-4363-a0e4-ff23cd5ef4f3" />
+
+
+Inside `[id].tsx` we can rename the functional component (in my case to `Court`), extract the `id` and then declare it to see in which court we're on like this:
 ```
 import {SafeAreaView} from "react-native-safe-area-context";
 import {Text} from "react-native";
 import {useLocalSearchParams} from "expo-router";
 
-const Courts = () => {
+const Court = () => {
 
     const {id} = useLocalSearchParams()
     return (
@@ -84,7 +87,6 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-        <Link href="/sign-in">Sign In</Link>
         <Link href="/explore">Explore</Link>
         <Link href="/profile">Profile</Link>
         <Link href="/courts/1">About</Link>
