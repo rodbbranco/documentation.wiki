@@ -45,3 +45,52 @@ Source: https://docs.expo.dev/router/layouts/#groups
 
 Then, inside `(tabs)` we can create files to display screens that will include tabs. You can name these files whatever suits your app.
 For now I'll call mine `explore.tsx` and `profile.tsx`
+
+In my case, I'm developing an app to showcase basketball courts locations, so I'll add a `courts` folder inside `(root)`.   
+Inside `properties` folder, create a new file `[id].tsx`,
+
+We can extract the `id` and then declare it to see in which court we're on:
+```
+import {SafeAreaView} from "react-native-safe-area-context";
+import {Text} from "react-native";
+import {useLocalSearchParams} from "expo-router";
+
+const Courts = () => {
+
+    const {id} = useLocalSearchParams()
+    return (
+        <SafeAreaView>
+            <Text>Court {id}</Text>
+        </SafeAreaView>
+    );
+};
+
+export default Courts;
+```
+
+In `index.tsx` we can do the following to check if the routes are working:
+
+```
+
+import {View} from "react-native";
+import {Link} from "expo-router";
+
+export default function Index() {
+    return (
+    <View
+      style={{
+        flex: 1,
+        justifyContent: "center",
+        alignItems: "center",
+      }}
+    >
+        <Link href="/sign-in">Sign In</Link>
+        <Link href="/explore">Explore</Link>
+        <Link href="/profile">Profile</Link>
+        <Link href="/courts/1">About</Link>
+    </View>
+  );
+}
+
+
+```
