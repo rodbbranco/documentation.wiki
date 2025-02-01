@@ -1,6 +1,6 @@
 Source: https://docs.expo.dev/
 
-# Expo Set up
+# Expo Setup
 
 ### Create expo project:
 `npx create-expo-app@latest`
@@ -36,7 +36,7 @@ This allows to start from an empty project, cleaning up the example that came by
 * Hit `r` on keyboard to reload the app.
 * Delete the `app-example` folder
 
-# Set up Routes
+# Setup Routes
 In the `the app directory`, create a `(root)` folder, and a `(tabs)` folder inside `(root)`. This is for organizational purposes only,  they won't display in the URL. 
 
 <img width="152" alt="image" src="https://github.com/user-attachments/assets/b76beac7-9eb5-46de-be4a-d29dadfb4720" />
@@ -96,3 +96,12 @@ export default function Index() {
 
 
 ```
+
+# Setup Nativewind
+Nativewind is a styling library. Source: https://www.nativewind.dev/
+
+Follow installation docs: https://www.nativewind.dev/getting-started/expo-router
+
+**If after following docs tailwindcss is not working, try the following:**
+* In `metro.config.js`, check if the path to `global.css` is correct
+* In `tailwind.config.js`, add `"./components/**/*.{js,jsx,ts,tsx}"` to the `content` array.
