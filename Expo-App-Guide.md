@@ -105,3 +105,18 @@ Follow installation docs: https://www.nativewind.dev/getting-started/expo-router
 **If after following the docs, tailwindcss is still not working, try the following:**
 * In `metro.config.js`, check if the path to `global.css` is correct
 * In `tailwind.config.js`, add `"./components/**/*.{js,jsx,ts,tsx}"` to the `content` array.
+
+# Splash Screen
+For some reason, the expo-splash-screen plugin doesn't seem to work. Instead, I'm using the `splash` property:
+
+´´´
+"expo": {
+    "name": "yourAppName",
+    //(...)
+    "icon": "./assets/images/yourAppIcon.png",
+    "splash": {
+      "image": "./assets/images/yourAppSplashScreenImage.png",
+      "resizeMode": "contain",   // or cover
+      "backgroundColor": "yourAppBgColor"
+    },
+```
