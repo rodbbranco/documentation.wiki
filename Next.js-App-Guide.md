@@ -24,3 +24,8 @@ Would you like to customize the import alias (`@/*` by default)? No
 
 * Install shadcn: https://ui.shadcn.com/docs/installation/next
 * Run `npx shadcn@latest add form`. Source: https://ui.shadcn.com/docs/components/form
+
+# Setup Neon and Drizzle
+
+[Neon](https://neon.tech/home)
+[Drizzle](https://orm.drizzle.team/)
