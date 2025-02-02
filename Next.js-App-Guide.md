@@ -27,5 +27,6 @@ Would you like to customize the import alias (`@/*` by default)? No
 
 # Setup Neon and Drizzle
 
-Database: [Neon](https://neon.tech/home) is a cloud-native Postgres solution designed for modern applications. It offers a serverless, fully managed, and scalable Postgres database.   
-ORM: [Drizzle](https://orm.drizzle.team/) is a TypeScript ORM (Object-Relational Mapping) library designed for working with SQL databases.
+**For Database:** [Neon](https://neon.tech/home) is a cloud-native Postgres solution designed for modern applications. It offers a serverless, fully managed, and scalable Postgres database.   
+
+**For ORM:** [Drizzle](https://orm.drizzle.team/) is a TypeScript ORM (Object-Relational Mapping) library designed for working with SQL databases.
