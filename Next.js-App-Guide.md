@@ -4,8 +4,6 @@ Next.js docs: https://nextjs.org/docs
 
 Follow [automatic installation](https://nextjs.org/docs/app/getting-started/installation#automatic-installation).
 
-Run `npx create-next-app@latest`
-
 These are the setting I usually go for:
 
 ```
