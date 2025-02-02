@@ -4,7 +4,7 @@ Next.js docs: https://nextjs.org/docs
 
 Follow [automatic installation](https://nextjs.org/docs/app/getting-started/installation#automatic-installation).
 
-These are the setting I usually go for:
+These are the settings I usually go for:
 
 ```
 Would you like to use TypeScript? Yes
