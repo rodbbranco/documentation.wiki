@@ -30,3 +30,68 @@ Would you like to customize the import alias (`@/*` by default)? No
 **For Database:** [Neon](https://neon.tech/home) is a cloud-native Postgres solution designed for modern applications. It offers a serverless, fully managed, and scalable Postgres database.   
 
 **For ORM:** [Drizzle](https://orm.drizzle.team/) is a TypeScript ORM (Object-Relational Mapping) library designed for working with SQL databases.
+
+# Auth.js
+
+[Installation](https://authjs.dev/getting-started/installation?framework=). Then, we can choose a provider.
+
+### Credentials Provider
+
+`Auth.ts` file example:
+
+```
+export const { handlers, signIn, signOut, auth } = NextAuth({
+  session: {
+    strategy: "jwt",
+  },
+  providers: [
+    CredentialsProvider({
+      async authorize(credentials) {
+        if (!credentials?.email || !credentials?.password) {
+          return null;
+        }
+
+        const user = await db
+          .select()
+          .from(users)
+          .where(eq(users.email, credentials.email.toString()))
+          .limit(1);
+
+        if (user.length === 0) return null;
+
+        const isPasswordValid = await compare(
+          credentials.password.toString(),
+          user[0].password,
+        );
+
+        if (!isPasswordValid) return null;
+
+        return {
+          id: user[0].id.toString(),
+          email: user[0].email.toString(),
+          name: user[0].fullName,
+        } as User;
+      },
+    }),
+  ],
+  pages: {
+    signIn: "/sign-in",
+  },
+  callbacks: {
+    async jwt({ token, user }) {
+      if (user) {
+        token.id = user.id;
+        token.name = user.name;
+      }
+      return token;
+    },
+    async session({ session, token }) {
+      if (session.user) {
+        session.user.id = token.id as string;
+        session.user.name = token.name as string;
+      }
+      return session;
+    },
+  },
+});
+```
