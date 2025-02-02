@@ -33,7 +33,7 @@ Would you like to customize the import alias (`@/*` by default)? No
 
 # Auth.js
 
-[Installation](https://authjs.dev/getting-started/installation?framework=). Then, we can choose a provider.
+Follow [Installation](https://authjs.dev/getting-started/installation?framework=)  steps. Then, we can choose a provider.
 
 ### Credentials Provider
 
