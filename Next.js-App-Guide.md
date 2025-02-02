@@ -95,3 +95,6 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
   },
 });
 ```
+
+* Setup `lib/actions/auth.ts`
+* Conditional render page redirects based on session: `app/(root)/layout.tsx` and `app/(auth)/layout.tsx`
