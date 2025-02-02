@@ -27,5 +27,5 @@ Would you like to customize the import alias (`@/*` by default)? No
 
 # Setup Neon and Drizzle
 
-[Neon](https://neon.tech/home)
+[Neon](https://neon.tech/home)   
 [Drizzle](https://orm.drizzle.team/)
