@@ -101,3 +101,6 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
 
 ### Rate-Limiting with Upstash Redis
 Docs: https://upstash.com/docs/redis/sdks/ratelimit-ts/gettingstarted
+
+Example to set up rate limiting for API routes:
+https://github.com/upstash/ratelimit-js/tree/main/examples/nextjs-middleware
