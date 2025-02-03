@@ -99,7 +99,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
 * Setup `lib/actions/auth.ts`
 * Conditional render page redirects based on session: `app/(root)/layout.tsx` and `app/(auth)/layout.tsx`
 
-### Rate-Limiting with Upstash Redis
+# Rate-Limiting with Upstash Redis
 Docs: https://upstash.com/docs/redis/sdks/ratelimit-ts/gettingstarted
 
 Example to set up rate limiting for API routes:
