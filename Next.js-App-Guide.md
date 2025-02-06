@@ -104,3 +104,12 @@ Docs: https://upstash.com/docs/redis/sdks/ratelimit-ts/gettingstarted
 
 Example to set up rate limiting for API routes:
 https://github.com/upstash/ratelimit-js/tree/main/examples/nextjs-middleware
+
+# Messaging and Scheduling to users
+[QStash](https://upstash.com/docs/qstash/overall/getstarted)
+
+# Automate user workflows
+[Upstash Workflows](https://upstash.com/docs/workflow/getstarted)
+
+# Email delivery
+[Resend](https://resend.com/)
